@@ -280,7 +280,7 @@ class _IsolateDemoState extends State<IsolateDemo> {
       padding: const EdgeInsets.all(16.0),
       child: Column(
         children: [
-          Text('Estado: \$_status', style: const TextStyle(fontSize: 18)),
+          Text('Estado: \$inactivo', style: const TextStyle(fontSize: 18)),
           const SizedBox(height: 12),
           ElevatedButton(
             onPressed: _runHeavyTask,
