@@ -5,6 +5,7 @@
     "version": "0.2.0",
     "configurations": [
         
+<<<<<<< HEAD
         {
             "name": "universidades",
             "request": "launch",
@@ -18,6 +19,12 @@
         },
         {
             "name": "universidades (release mode)",
+=======
+        
+        {
+            "name": "taller_flutter (release mode)",
+            "cwd": "registro_clases\\taller_flutter",
+>>>>>>> 7af8bfb322851ceeb59cbddbc042bc0e9d50db90
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"
