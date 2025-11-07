@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413766310669",
+    "project_id": "universidades-96421",
+    "storage_bucket": "universidades-96421.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413766310669:android:ceb581930a5fa47fd7ee44",
+        "android_client_info": {
+          "package_name": "com.example.universidades"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3FrDAvA3_VVQBZRfesk34w7XMcyuRbNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
